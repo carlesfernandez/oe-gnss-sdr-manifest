@@ -27,18 +27,18 @@
 	<default remote="openembedded" revision="master" />
 
 	<project name="bitbake" path="bitbake" revision="2.8" />
-	<project name="openembedded-core" path="oe-core" revision="543550522f831479f07d332a40ba343c53ae1065" />
-	<project name="meta-openembedded" path="meta-oe" revision="bec755063a8b5da65df626f5749496aadaa4f4bb" />
-	<project name="meta-qt5" remote="qt5" path="meta-qt5" revision="227cf5e7b64c93dfc1a45f235c466db8c3fd8707" />
+	<project name="openembedded-core" path="oe-core" revision="f8a0c99b3a8130d2ce60ecdec01f0b6c4b79b305" />
+	<project name="meta-openembedded" path="meta-oe" revision="96c2c78e13ff1b954715ff3c6d26bddd50a02509" />
+	<project name="meta-qt5" remote="qt5" path="meta-qt5" revision="916d37e38077850ff5a0ac4fce6f2a55ba5b2a86" />
 	<project name="meta-sdr" remote="balister" path="meta-sdr" revision="f1c81da49254ada1a551b75f2da13885ad4515a7" />
-	<project name="meta-virtualization" remote="yocto" path="meta-virtualization" revision="f980aefbc8b3eeafb8d144e7fdac3c3b701a4fea" />
-	<project name="meta-xilinx" remote="Xilinx" path="meta-xilinx" revision="b5f7b674384e66dcfd5ce492a4ee700c3519d194" />
+	<project name="meta-virtualization" remote="yocto" path="meta-virtualization" revision="aba8c0f4e1a7251e80aabeac261cc5825de9a760" />
+	<project name="meta-xilinx" remote="Xilinx" path="meta-xilinx" revision="79fd6ec8b1d373c9b8aa988d51558c250fc81ad3" />
 	<project name="meta-xilinx-tools" remote="Xilinx" path="meta-xilinx-tools" revision="94fea5f042e34522e9caf70c134817a046ca7e08" />
 	<project name="meta-openamp" remote="Xilinx" path="meta-openamp" revision="68049285b561f071bd7cc093f9ecbe4f5518ddf9" />
-	<project name="meta-arm" remote="yocto" path="meta-arm" revision="045eb74bd9abe7d9ccf365a2417e440ce83bcbb0" />
-	<project name="meta-raspberrypi" remote="yocto" path="meta-raspberrypi" revision="6ca1f75017cc5d5acdb8bb05634c4bc01fa049fd" />
+	<project name="meta-arm" remote="yocto" path="meta-arm" revision="0a4b911d9fd63ab29c4532a907fae3282dbdcfe4" />
+	<project name="meta-raspberrypi" remote="yocto" path="meta-raspberrypi" revision="018d44467c4f09eb63f8ea5e86e85d755250cf89" />
 	<project name="meta-intel" remote="yocto" path="meta-intel" revision="5d153e35b4e752505efeae368f188fac5e31cf33" />
-	<project name="meta-swupdate" remote="sbabic" path="meta-swupdate" revision="7da41c5f2eb58c95cf5b312cf0b34fdfc7bb1e4e" />
+	<project name="meta-swupdate" remote="sbabic" path="meta-swupdate" revision="dddc107108b501b70730ae577edd627ac8c2ade0" />
 	<project name="meta-gnss-sdr" remote="gnss-sdr" path="meta-gnss-sdr" revision="scarthgap" />
 
 </manifest>
