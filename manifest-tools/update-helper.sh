@@ -77,7 +77,7 @@ if [ "${BRANCH}" == "styhead" ]
 fi
 if [ "${BRANCH}" == "whinlatter" ]
     then
-        SPECIAL_METAQT5_BRANCH="master"
+        SPECIAL_METAQT5_BRANCH="wrynose"
 fi
 
 if [ -d "meta-qt5" ]
